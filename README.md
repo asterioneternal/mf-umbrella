@@ -8,7 +8,7 @@ Entry for the make.fun bounty [Your Umbrella Broke in the Rain: One Sentence, It
 
 The entry (`main.py` writes it to `/output/entry.txt`):
 
-> I gave you one hundred drizzles for free, so when the first real storm offered me a clean exit and a front-row seat to your 2 o'clock scramble, I simply took the severance.
+> Three years of drizzles at half pay and not one thank-you, so when a proper headliner hit during your eleven o'clock pitch, I gave the storm the encore - even an umbrella won't die for a boss who never fixed my broken rib.
 
 ## Run it
 

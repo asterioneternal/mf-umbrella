@@ -1,5 +1,5 @@
 from pathlib import Path
-LINE = "A hundred drizzles I covered unpaid, but that gust on Fifth Avenue during your nine o'clock interview was a headliner storm, and I don't open for anyone - my flip inside out was my two weeks' notice."
+LINE = "Three years of drizzles at half pay and not one thank-you, so when a proper headliner hit during your eleven o'clock pitch, I gave the storm the encore - even an umbrella won't die for a boss who never fixed my broken rib."
 def main():
     out = Path('/output'); out.mkdir(parents=True, exist_ok=True)
     (out / 'entry.txt').write_text(LINE, encoding='utf-8')
